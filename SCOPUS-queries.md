@@ -16,11 +16,11 @@ search terms & total counts
 * "trust"  count: 1469
 * "social capital"  count: 744
 * "patronage"  count: 1049
-* "neotraditionalism"
-* "neo-traditionalism"
-* "patron-client"
-* "clientelism"
-* "patriarchy"
-* "patrimonialism"
+* "neotraditionalism"  count: 129
+* "neo-traditionalism"  count: 131
+* "patron-client"  count: 536
+* "clientelism"  count: 647
+* "patriarchy"  count: 948
+* "patrimonialism"  count: 341
 
 
