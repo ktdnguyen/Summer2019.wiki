@@ -9,13 +9,13 @@
 
 
 search terms & total counts
-* "norms"
-* "norm"
-* "networks"
-* "network"
-* "trust"
-* "social capital"
-* "patronage"
+* "norms"  count: 1647
+* "norm"  count: 1647
+* "networks"  count: 1521
+* "network"  count: 1521
+* "trust"  count: 1469
+* "social capital"  count: 744
+* "patronage"  count: 1049
 * "neotraditionalism"
 * "neo-traditionalism"
 * "patron-client"
