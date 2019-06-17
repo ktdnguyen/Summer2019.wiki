@@ -9,18 +9,21 @@
 
 
 search terms & total counts
-* "norms"  count: 1647
-* "norm"  count: 1647
-* "networks"  count: 1521
-* "network"  count: 1521
-* "trust"  count: 1469
-* "social capital"  count: 744
-* "patronage"  count: 1049
-* "neotraditionalism"  count: 129
-* "neo-traditionalism"  count: 131
-* "patron-client"  count: 536
-* "clientelism"  count: 647
-* "patriarchy"  count: 948
-* "patrimonialism"  count: 341
+* "social capital"  count: 13381
+* "norms"  count: 55883
+* "norm"  count: 55883
+* "networks"  count: 207825
+* "network"  count: 207808
+* "trust"  count: 37521
+
+* "patronage"  count: 4036
+* "neotraditionalism"  count: 24
+* "neo-traditionalism"  count: 32
+* "patron-client"  count: 524
+* "patron"  count: 6431
+* "client"  count: 34506
+* "clientelism"  count: 1152
+* "patriarchy"  count: 3051
+* "patrimonialism"  count: 266
 
 
