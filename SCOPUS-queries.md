@@ -1,5 +1,5 @@
 
-## 2019.06.12 - STANDARD query of social capital & neotraditionalism keywords
+## 2019.06.12 - STANDARD query of social capital keywords
 
 * view_type="STANDARD"
 * start_year=2019
@@ -8,7 +8,7 @@
 * authorizedIPFlag=False
 
 
-search terms & total counts
+search terms & total counts for social capital
 * "social capital"  count: 13381
 * "norms"  count: 55883
 * "norm"  count: 55883
@@ -16,6 +16,7 @@ search terms & total counts
 * "network"  count: 207808
 * "trust"  count: 37521
 
+search terms & total counts for patronage
 * "patronage"  count: 4036
 * "neotraditionalism"  count: 24
 * "neo-traditionalism"  count: 32
